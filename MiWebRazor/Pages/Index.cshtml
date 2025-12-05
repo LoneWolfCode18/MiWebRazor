@@ -1,0 +1,36 @@
+﻿@page
+@model MiWebRazor.Pages.IndexModel
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-4">Bienvenidos a MiWebRazor</h1>
+    <p class="lead">Tu página web creada con ASP.NET Razor Pages 💻✨</p>
+
+    <img src="https://cdn-icons-png.flaticon.com/512/2721/2721298.png"
+         alt="imagen" width="160" class="mt-4" />
+
+    <hr />
+
+    <h3>Nuestras Secciones</h3>
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <h4>Nosotros</h4>
+            <p>Conoce quiénes somos y qué hacemos.</p>
+            <a class="btn btn-primary" asp-page="/Nosotros">Ir</a>
+        </div>
+
+        <div class="col-md-4">
+            <h4>Productos</h4>
+            <p>Explora nuestro catálogo de productos.</p>
+            <a class="btn btn-primary" asp-page="/Producto">Ir</a>
+        </div>
+
+        <div class="col-md-4">
+            <h4>Contacto</h4>
+            <p>¿Tienes dudas? ¡Escríbenos!</p>
+            <a class="btn btn-primary" asp-page="/Contacto">Ir</a>
+        </div>
+    </div>
+</div>

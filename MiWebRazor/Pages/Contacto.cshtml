@@ -1,0 +1,27 @@
+﻿@page
+@model MiWebRazor.Pages.ContactoModel
+@{
+    ViewData["Title"] = "Contacto";
+}
+
+<h1>Contacto</h1>
+
+<p>Completa el formulario para ponerte en contacto con nosotros.</p>
+
+<form method="post">
+    <label>Nombre:</label>
+    <input type="text" name="Nombre" class="form-control" />
+
+    <label>Correo:</label>
+    <input type="email" name="Correo" class="form-control" />
+
+    <label>Mensaje:</label>
+    <textarea name="Mensaje" class="form-control"></textarea>
+
+    <button type="submit">Enviar</button>
+</form>
+
+@if (Model.MensajeEnviado)
+{
+    <p style="color: green">¡Tu mensaje fue enviado con éxito!</p>
+}
